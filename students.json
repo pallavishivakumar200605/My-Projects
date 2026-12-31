@@ -1,0 +1,22 @@
+[
+    {
+        "name": "pallavi",
+        "roll_no": "123",
+        "course": "bca"
+    },
+    {
+        "name": "anu",
+        "roll_no": "134",
+        "course": "bca"
+    },
+    {
+        "name": "amulya",
+        "roll_no": "145",
+        "course": "bca"
+    },
+    {
+        "name": "bhanu",
+        "roll_no": "08",
+        "course": "bca"
+    }
+]
